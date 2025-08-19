@@ -1,0 +1,17 @@
+<h2>Q4: Employees with formatting</h2>
+<table>
+  <thead>
+    <tr>
+      <th>Code</th><th>Name</th><th>Gender</th><th>Annual Salary</th><th>Date of Birth</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr *ngFor="let e of employees">
+      <td>{{ e.code | uppercase }}</td>
+      <td>{{ e.name }}</td>
+      <td>{{ e.gender }}</td>
+      <td>{{ e.annualSalary | currency:'INR':'symbol':'1.0-2' }}</td>
+      <td>{{ e.dateOfBirth | date:'fullDate' }}</td>
+    </tr>
+  </tbody>
+</table>

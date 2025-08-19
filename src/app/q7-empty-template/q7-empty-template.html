@@ -1,0 +1,11 @@
+<h2>Q7: ng-template when no records</h2>
+
+<ng-container *ngIf="employees.length; else empty">
+  <ul>
+    <li *ngFor="let e of employees">{{ e.name }}</li>
+  </ul>
+</ng-container>
+
+<ng-template #empty>
+  <h1>There are no records</h1>
+</ng-template>

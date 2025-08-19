@@ -1,0 +1,18 @@
+<h2>Q5: Employee List (from Service)</h2>
+<table *ngIf="employees.length; else noRows">
+  <thead>
+    <tr>
+      <th>Code</th><th>Name</th><th>Gender</th><th>Annual Salary</th><th>DOB</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr *ngFor="let e of employees">
+      <td>{{ e.code | uppercase }}</td>
+      <td>{{ e.name }}</td>
+      <td>{{ e.gender }}</td>
+      <td>{{ e.annualSalary | currency:'INR':'symbol':'1.0-2' }}</td>
+      <td>{{ e.dateOfBirth | date:'fullDate' }}</td>
+    </tr>
+  </tbody>
+</table>
+<ng-template #noRows><p>No employees.</p></ng-template>

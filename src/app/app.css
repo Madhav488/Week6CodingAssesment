@@ -1,0 +1,8 @@
+.nav {
+  display: flex;
+  gap: 12px;
+  padding: 12px;
+  border-bottom: 1px solid #ddd;
+}
+.nav a { text-decoration: none; color: #1976d2; }
+.nav a:hover { text-decoration: underline; }

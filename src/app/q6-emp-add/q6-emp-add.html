@@ -1,0 +1,29 @@
+<h2>Q6: Add Employee (Service)</h2>
+
+<form (ngSubmit)="add()">
+  <label>Code: <input required [(ngModel)]="model.code" name="code" /></label>
+  <label>Name: <input required [(ngModel)]="model.name" name="name" /></label>
+
+  <label>
+    Gender:
+    <select [(ngModel)]="model.gender" name="gender">
+      <option>Male</option>
+      <option>Female</option>
+    </select>
+  </label>
+
+  <label>
+    Annual Salary:
+    <input type="number" [(ngModel)]="model.annualSalary" name="annualSalary" />
+  </label>
+
+  <label>
+    Date of Birth:
+    <input type="date" required [(ngModel)]="model.dateOfBirth" name="dateOfBirth" />
+  </label>
+
+  <button type="submit">Add</button>
+  <a routerLink="/q5" class="link">Go to List</a>
+</form>
+
+<p class="ok" *ngIf="saved">Saved! Open the list to verify.</p>

@@ -1,0 +1,7 @@
+<h2>Q8: Parent → Child @Input()</h2>
+<label>
+  Parent Name:
+  <input type="text" [(ngModel)]="parentName" />
+</label>
+
+<app-q8-child [name]="parentName"></app-q8-child>
